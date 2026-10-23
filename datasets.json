@@ -418,5 +418,117 @@
         "description": "The absolute foundation for digital forensics, e-discovery, and insider-threat detection. Contains half a million emails from Enron executives prior to the company's collapse.",
         "category": "Email",
         "status": "active"
+    },
+    {
+        "name": "Malware Families Catalog",
+        "url": "https://malware-families-catalog.systemhelpdesk.com",
+        "description": "Curated threat intelligence dataset covering 2,900+ real-world malware families with MITRE ATT&CK mappings, YARA rules, and incident checklists.",
+        "category": "State of the Art (2026)",
+        "status": "active"
+    },
+    {
+        "name": "National Vulnerability Database (NVD) Data Feeds",
+        "url": "https://nvd.nist.gov/vuln/data-feeds",
+        "description": "Structured JSON feeds of published CVE records with CVSS metrics, CWE classifications, and affected CPE configurations.",
+        "category": "Software",
+        "status": "active"
+    },
+    {
+        "name": "Juliet Test Suite for C/C++ and Java",
+        "url": "https://samate.nist.gov/SARD/test-suites/112",
+        "description": "NIST benchmark collection of over 60,000 synthetic test cases with labeled software weaknesses across 118 Common Weakness Enumeration (CWE) categories.",
+        "category": "Software",
+        "status": "active"
+    },
+    {
+        "name": "SpamAssassin Public Corpus",
+        "url": "https://spamassassin.apache.org/old/publiccorpus/",
+        "description": "Standard labeled dataset of thousands of historical spam and ham messages widely used for training NLP classification models and email filtering systems.",
+        "category": "Email",
+        "status": "active"
+    },
+    {
+        "name": "MalwareBazaar",
+        "url": "https://bazaar.abuse.ch/",
+        "description": "Community-driven dataset providing access to millions of verified malware binary samples, unpacking classifications, and execution telemetry for security researchers.",
+        "category": "Binaries",
+        "status": "active"
+    },
+    {
+        "name": "MalShare",
+        "url": "https://malshare.com/",
+        "description": "Free malware community repository providing researchers with access to live malicious samples, unpacked binaries, and daily virus feeds.",
+        "category": "Binaries",
+        "status": "active"
+    },
+    {
+        "name": "theZoo",
+        "url": "https://github.com/ytisf/theZoo",
+        "description": "Open-source repository of live malware binaries and source code maintained for security analysis and reverse engineering education.",
+        "category": "Binaries",
+        "status": "active"
+    },
+    {
+        "name": "PhishTank",
+        "url": "https://phishtank.org/",
+        "description": "Collaborative clearinghouse and live dataset tracking validated malicious phishing URLs, target brandings, and submission timestamps.",
+        "category": "Phishing",
+        "status": "active"
+    },
+    {
+        "name": "OpenPhish",
+        "url": "https://openphish.com/",
+        "description": "Real-time automated threat intelligence feed identifying zero-day phishing websites and fraudulent infrastructure.",
+        "category": "Phishing",
+        "status": "active"
+    },
+    {
+        "name": "SigmaHQ Rules",
+        "url": "https://github.com/SigmaHQ/sigma",
+        "description": "The open, vendor-agnostic signature format and dataset for log-based threat detection and SIEM rule engineering.",
+        "category": "MISC",
+        "status": "active"
+    },
+    {
+        "name": "HarmBench",
+        "url": "https://github.com/centerforaisafety/HarmBench",
+        "description": "Standardized evaluation benchmark and dataset developed by the Center for AI Safety for automated red-teaming, prompt injection, and frontier LLM jailbreak defenses.",
+        "category": "Generative AI & LLM Security",
+        "status": "active"
+    },
+    {
+        "name": "Garak Payloads",
+        "url": "https://github.com/leondz/garak",
+        "description": "Open-source LLM vulnerability assessment generator and probe dataset evaluating models against prompt injection, hallucination, data leakage, and system prompt extraction.",
+        "category": "Generative AI & LLM Security",
+        "status": "active"
+    },
+    {
+        "name": "OpenSSF Malicious Packages",
+        "url": "https://github.com/ossf/malicious-packages",
+        "description": "Authoritative open-source dataset by the Open Source Security Foundation cataloging verified malicious packages, supply-chain backdoors, and typo-squatting campaigns across PyPI, npm, RubyGems, and crates.io.",
+        "category": "Software Supply Chain",
+        "status": "active"
+    },
+    {
+        "name": "OSV (Open Source Vulnerabilities)",
+        "url": "https://osv.dev/",
+        "description": "Distributed open-source vulnerability database with precise package version ranges and machine-readable schema for open-source ecosystems.",
+        "category": "Software Supply Chain",
+        "status": "active"
+    },
+    {
+        "name": "EPSS (Exploit Prediction Scoring System)",
+        "url": "https://www.first.org/epss/",
+        "description": "Machine-learning model scores estimating the daily probability that a software vulnerability will be exploited in the wild.",
+        "category": "Threat Intelligence & Vulnerability Data",
+        "status": "active"
+    },
+    {
+        "name": "ThreatFox",
+        "url": "https://threatfox.abuse.ch/",
+        "description": "Community-driven database sharing Indicators of Compromise (IOCs) including C2 domains, IP addresses, and payload hashes directly associated with active malware families.",
+        "category": "Threat Intelligence & Vulnerability Data",
+        "status": "active"
     }
 ]

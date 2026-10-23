@@ -49,6 +49,7 @@ Happy learning!
 
 
 ## 🏆 Maintainer's Choice: Featured Dataset
+- [Malware Families Catalog](https://malware-families-catalog.systemhelpdesk.com) - Curated threat intelligence dataset covering 2,900+ real-world malware families with MITRE ATT&CK technique mappings, detection signatures, YARA rules, and emergency incident containment checklists. Available via interactive web explorer, REST API, JSONL, and Parquet.
 
 
 ## Datasets
@@ -76,6 +77,8 @@ Happy learning!
 
 ### Software
 - [JavaScript Vulnerability dataset](http://www.inf.u-szeged.hu/~ferenc/papers/JSVulnerabilityDataSet/)  - Dataset constructed from the vulnerability information in public databases of the Node Security Project and the Snyk platform, and code fixing patches from GitHub.
+- [National Vulnerability Database (NVD) Data Feeds](https://nvd.nist.gov/vuln/data-feeds) - Structured JSON feeds of published CVE records with CVSS metrics, CWE classifications, and affected CPE configurations.
+- [Juliet Test Suite for C/C++ and Java](https://samate.nist.gov/SARD/test-suites/112) - NIST benchmark collection of over 60,000 synthetic test cases with labeled software weaknesses across 118 Common Weakness Enumeration (CWE) categories.
 
 ### WebApps
 - [Web Attack Payloads](https://github.com/foospidy/payloads) - A collection of web attack payloads.
@@ -104,6 +107,7 @@ Happy learning!
 
 ### Email
 - [The Enron Email Corpus](https://www.cs.cmu.edu/~enron/) - The absolute foundation for digital forensics, e-discovery, and insider-threat detection. Contains half a million emails from Enron executives prior to the company's collapse.
+- [SpamAssassin Public Corpus](https://spamassassin.apache.org/old/publiccorpus/) - Standard labeled dataset of thousands of historical spam and ham messages widely used for training NLP classification models and email filtering systems.
 
 ### Fraud
 - [Credit Card Fraud](https://www.kaggle.com/samkirkiles/credit-card-fraud/data) - The datasets contains transactions made by credit cards in September 2013 by european cardholders. This dataset presents transactions that occurred in two days, where we have 492 frauds out of 284,807 transactions. The dataset is highly unbalanced, the positive class (frauds) account for 0.172% of all transactions.
@@ -113,9 +117,14 @@ Happy learning!
 - [Threat_Research](https://github.com/JonathanPhillips/Threat_Research) - Centralized repository to dump threat research data gathered from my network of honeypots.
 
 ### Binaries
+- [MalwareBazaar](https://bazaar.abuse.ch/) - Community-driven dataset providing access to millions of verified malware binary samples, unpacking classifications, and execution telemetry for security researchers.
+- [MalShare](https://malshare.com/) - Free malware community repository providing researchers with access to live malicious samples, unpacked binaries, and daily virus feeds.
+- [theZoo](https://github.com/ytisf/theZoo) - Open-source repository of live malware binaries and source code maintained for security analysis and reverse engineering education.
 
 ### Phishing
-- [Phishing Websites Data Set](https://archive.ics.uci.edu/ml/datasets/phishing+websites#) - In this dataset, we shed light on the important features that have proved to be sound and effective in predicting phishing websites. In addition, we propose some new features.
+- [Phishing Websites Data Set](https://archive.ics.uci.edu/ml/datasets/phishing+websites#) - Benchmark dataset of 11,000+ website feature vectors designed for training machine-learning phishing classifiers.
+- [PhishTank](https://phishtank.org/) - Collaborative clearinghouse and live dataset tracking validated malicious phishing URLs, target brandings, and submission timestamps.
+- [OpenPhish](https://openphish.com/) - Real-time automated threat intelligence feed identifying zero-day phishing websites and fraudulent infrastructure.
 
 ### Passwords
 - [Yahoo Password Frequency Corpus](https://figshare.com/articles/Yahoo_Password_Frequency_Corpus/2057937) - This dataset includes sanitized password frequency lists collected from Yahoo in May 2011.
@@ -124,6 +133,7 @@ Happy learning!
 
 ### MISC
 - [SecRepo](https://www.secrepo.com/) - Samples of Security Related Data.
+- [SigmaHQ Rules](https://github.com/SigmaHQ/sigma) - The open, vendor-agnostic signature format and dataset for log-based threat detection and SIEM rule engineering.
 
 
 ### Generative AI & LLM Security
@@ -133,6 +143,8 @@ Happy learning!
 - [Jailbreak_LLMs](https://github.com/verazuo/jailbreak_llms) - A massive, highly-cited dataset of 15,140 prompts in the wild, including 1,405 specifically categorized as jailbreak prompts.
 - [Awesome-Jailbreak-on-LLMs](https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs) - An actively maintained, curated list of research papers, defense frameworks, and detection methods for modern LLMs.
 - [CIC-SBAN Datasets 2025](https://www.unb.ca/cic/datasets/#sban-2025) - A modern dataset from the Canadian Institute for Cybersecurity focusing specifically on Large Language Model (LLM) security, prompt injection payloads, and model extraction attacks.
+- [HarmBench](https://github.com/centerforaisafety/HarmBench) - Standardized evaluation benchmark and dataset developed by the Center for AI Safety for automated red-teaming, prompt injection, and frontier LLM jailbreak defenses.
+- [Garak Payloads](https://github.com/leondz/garak) - Open-source LLM vulnerability assessment generator and probe dataset evaluating models against prompt injection, hallucination, data leakage, and system prompt extraction.
 
 ### Modern Malware Benchmarks
 - [EMBER2024](https://github.com/elastic/ember) - Released in 2025, this is a massive update to the original EMBER benchmark. It includes metadata, labels, and features for over 3.2 million files across six formats, specifically designed for training ML models against modern evasive malware.
@@ -147,7 +159,8 @@ Happy learning!
 - [Flaws.cloud Logs](https://flaws.cloud/) - Log datasets from the famous AWS security challenges, providing real-world CloudTrail and S3 access logs of cloud compromise.
 
 ### Software Supply Chain
-
+- [OpenSSF Malicious Packages](https://github.com/ossf/malicious-packages) - Authoritative open-source dataset by the Open Source Security Foundation cataloging verified malicious packages, supply-chain backdoors, and typo-squatting campaigns across PyPI, npm, RubyGems, and crates.io.
+- [OSV (Open Source Vulnerabilities)](https://osv.dev/) - Distributed open-source vulnerability database with precise package version ranges and machine-readable schema for open-source ecosystems.
 
 ### Governance, Risk, and Compliance (C-Suite)
 - [VERIS Community Database (VCDB)](https://github.com/vz-risk/VCDB) - A public, open-source repository of security incidents documented using the VERIS framework. This dataset powers the annual Verizon Data Breach Investigations Report (DBIR) and is critical for enterprise risk modeling.
@@ -164,6 +177,8 @@ Happy learning!
 
 ### Threat Intelligence & Vulnerability Data
 - [CISA Known Exploited Vulnerabilities (KEV) Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) - The authoritative, constantly updated dataset of CVEs that carry active, real-world exploitation evidence. Essential for vulnerability prioritization research.
+- [EPSS (Exploit Prediction Scoring System)](https://www.first.org/epss/) - Machine-learning model scores estimating the daily probability that a software vulnerability will be exploited in the wild.
+- [ThreatFox](https://threatfox.abuse.ch/) - Community-driven database sharing Indicators of Compromise (IOCs) including C2 domains, IP addresses, and payload hashes directly associated with active malware families.
 - [Cybersecurity Attacks & Defense Dataset 2026](https://www.kaggle.com/datasets) - A curated Kaggle dataset aggregating real-world threat data from 2024–2026, including malicious domains, IPs, and CVE exploit patterns.
 
 ### ICS & Critical Infrastructure Security
