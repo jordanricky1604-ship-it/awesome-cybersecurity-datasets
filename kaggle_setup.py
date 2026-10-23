@@ -33,7 +33,7 @@ This is a Meta-Dataset containing 100% verified links to the most critical datas
 
 🌐 **INTERACTIVE SEARCHABLE DATABASE:**
 To easily search and filter these datasets by category, please visit our official interactive Web App:
-**[https://jordanricky1604-ship-it.github.io/Awesome-Cybersecurity-Datasets/](https://jordanricky1604-ship-it.github.io/Awesome-Cybersecurity-Datasets/)**
+**[https://jordanricky1604-ship-it.github.io/awesome-cybersecurity-datasets/](https://jordanricky1604-ship-it.github.io/awesome-cybersecurity-datasets/)**
 
 ## Why use this dataset?
 The original 2021 Awesome Cybersecurity Datasets repository was abandoned. We took over active maintenance, purged all the dead links, and mapped everything into this clean JSON format.

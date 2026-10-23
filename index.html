@@ -13,7 +13,7 @@ layout: null
     <!-- Open Graph Data -->
     <meta property="og:title" content="Awesome Cybersecurity Datasets">
     <meta property="og:description" content="State-of-the-art cybersecurity datasets for modern threat research.">
-    <meta property="og:url" content="https://jordanricky1604-ship-it.github.io/Awesome-Cybersecurity-Datasets/">
+    <meta property="og:url" content="https://jordanricky1604-ship-it.github.io/awesome-cybersecurity-datasets/">
     
     <!-- Google Fonts & Icons -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -26,7 +26,7 @@ layout: null
       "@type": "ItemList",
       "name": "Awesome Cybersecurity Datasets",
       "description": "State-of-the-art cybersecurity datasets.",
-      "url": "https://jordanricky1604-ship-it.github.io/Awesome-Cybersecurity-Datasets/",
+      "url": "https://jordanricky1604-ship-it.github.io/awesome-cybersecurity-datasets/",
       "publisher": {
         "@type": "Organization",
         "name": "SystemHelpdesk"
@@ -198,10 +198,11 @@ layout: null
         <p>A curated, actively maintained list of amazingly awesome cybersecurity datasets.</p>
         <div class="badges">
             <span class="badge verified"><i class="fa-solid fa-check-circle"></i> 100% Validated Links</span>
+            <span class="badge" id="countBadge"><i class="fa-solid fa-database"></i> 76 Curated Datasets</span>
             <span class="badge"><i class="fa-solid fa-calendar"></i> Updated 2026</span>
             <span class="badge"><i class="fa-brands fa-github"></i> SystemHelpdesk</span>
         </div>
-        <a href="https://github.com/jordanricky1604-ship-it/Awesome-Cybersecurity-Datasets/issues/new?assignees=&labels=dataset-submission&projects=&template=new-dataset.yml" class="submit-btn" target="_blank">
+        <a href="https://github.com/jordanricky1604-ship-it/awesome-cybersecurity-datasets/issues/new?assignees=&labels=dataset-submission&projects=&template=new-dataset.yml" class="submit-btn" target="_blank">
             <i class="fa-solid fa-plus"></i> Submit a Dataset
         </a>
     </header>
@@ -235,6 +236,9 @@ layout: null
                 return a.name.localeCompare(b.name);
             });
             
+            if (document.getElementById('countBadge')) {
+                document.getElementById('countBadge').innerHTML = '<i class="fa-solid fa-database"></i> ' + allDatasets.length + ' Curated Datasets';
+            }
             populateCategories();
             renderDatasets(allDatasets);
         })
