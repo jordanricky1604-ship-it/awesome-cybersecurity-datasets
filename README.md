@@ -1,21 +1,6 @@
 # Awesome Cybersecurity Datasets [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-
-
-> 🛡️ **AUTHORITATIVE 2026 FORK**
-> The original Awesome-Cybersecurity-Datasets repository was abandoned in 2021 and left to rot. 
-> This is the **actively maintained, state-of-the-art continuation** by SystemHelpdesk. We have purged dead links and added the critical datasets (LLMs, modern malware, cloud) required for 2026 threat research.
-> 
-> 🌐 **[View the Interactive, Searchable Version](https://jordanricky1604-ship-it.github.io/awesome-cybersecurity-datasets/)**
-> 🤗 **[Hugging Face Dataset Mirror](https://huggingface.co/Jordan123234)**
-> 📊 **[Kaggle Dataset Mirror](https://www.kaggle.com/rickyjordan)**
-> 📝 **[Dev.to Technical Guides](https://dev.to/jordanricky1604-ship-it)**
-
-A curated list of amazingly awesome Cybersecurity datasets. 
-
-Please contribute to this list with new datasets by sending me a pull request.
-
-Happy learning!
+> Datasets for cybersecurity research across network traffic, malware analysis, vulnerability intelligence, and machine learning benchmarks.
 
 ## Contents
 - [🏆 Maintainer's Choice: Featured Dataset](#-maintainers-choice-featured-dataset)
@@ -189,3 +174,14 @@ Happy learning!
 - [DeepfakeBench](https://github.com/SCLBD/DeepfakeBench) - A comprehensive benchmark dataset containing state-of-the-art (SOTA) image and video detection methods for standardized evaluation.
 - [FaceForensics++](https://github.com/ondyari/FaceForensics) - One of the most common datasets, consisting of 1,000 original videos manipulated using Deepfakes, Face2Face, FaceSwap, and NeuralTextures.
 - [Celeb-DF (v2)](https://github.com/yuezunli/celeb-deepfakeforensics) - A large-scale, high-quality dataset containing 590 real videos and 5,639 deepfake videos, known for being extremely challenging due to high visual quality.
+
+## Contributing
+
+Contributions welcome! Read the [contribution guidelines](contributing.md) first.
+
+## Footnotes
+
+- [Interactive Searchable Version](https://jordanricky1604-ship-it.github.io/awesome-cybersecurity-datasets/) - Web catalog and search interface.
+- [Hugging Face Dataset Mirror](https://huggingface.co/Jordan123234) - Machine learning parquet exports.
+- [Kaggle Dataset Mirror](https://www.kaggle.com/rickyjordan) - Tabular benchmarks and CSV datasets.
+- [Dev.to Technical Guides](https://dev.to/jordanricky1604-ship-it) - Threat research and dataset tutorials.
