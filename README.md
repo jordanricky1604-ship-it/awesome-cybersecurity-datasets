@@ -1,179 +1,140 @@
-# Awesome Cybersecurity Datasets [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
+# Awesome Cybersecurity Datasets [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Datasets for cybersecurity research across network traffic, malware analysis, vulnerability intelligence, and machine learning benchmarks.
+> Empirical network captures, malware corpora, security telemetry logs, and vulnerability benchmarks for threat research.
 
 ## Contents
-- [🏆 Maintainer's Choice: Featured Dataset](#-maintainers-choice-featured-dataset)
-- [Datasets](#datasets)
-  - [Network traffic](#network-traffic)
-  - [Malware](#malware)
-  - [Software](#software)
-  - [WebApps](#webapps)
-  - [URLs & Domain Names](#urls--domain-names)
-  - [Host](#host)
-  - [Email](#email)
-  - [Fraud](#fraud)
-  - [Honeypots](#honeypots)
-  - [Binaries](#binaries)
-  - [Phishing](#phishing)
-  - [Passwords](#passwords)
-  - [MISC](#misc)
-  - [Generative AI & LLM Security](#generative-ai--llm-security)
-  - [Modern Malware Benchmarks](#modern-malware-benchmarks)
-  - [Cloud & Container Security](#cloud--container-security)
-  - [Software Supply Chain](#software-supply-chain)
-  - [Governance, Risk, and Compliance (C-Suite)](#governance-risk-and-compliance-c-suite)
-  - [Web3 & Smart Contracts](#web3--smart-contracts)
-  - [Automotive & IoT Security](#automotive--iot-security)
-  - [Threat Intelligence & Vulnerability Data](#threat-intelligence--vulnerability-data)
-  - [ICS & Critical Infrastructure Security](#ics--critical-infrastructure-security)
-  - [Deepfake & Synthetic Media Detection](#deepfake--synthetic-media-detection)
 
+- [Network Traffic](#network-traffic)
+- [Malware](#malware)
+- [Software Vulnerabilities](#software-vulnerabilities)
+- [Web Applications](#web-applications)
+- [URLs and Domains](#urls-and-domains)
+- [Host and Detection Telemetry](#host-and-detection-telemetry)
+- [Email, Phishing, and Fraud](#email-phishing-and-fraud)
+- [Passwords and Credentials](#passwords-and-credentials)
+- [Generative AI and LLM Security](#generative-ai-and-llm-security)
+- [Cloud and Container Security](#cloud-and-container-security)
+- [Software Supply Chain](#software-supply-chain)
+- [Governance and Insider Threat](#governance-and-insider-threat)
+- [IoT and ICS Security](#iot-and-ics-security)
+- [Threat Intelligence](#threat-intelligence)
+- [Deepfake and Synthetic Media](#deepfake-and-synthetic-media)
 
+## Network Traffic
 
+- [AWID](https://icsdweb.aegean.gr/awid/) - Labeled 802.11 wireless MAC-layer frame captures covering WEP/WPA attacks and rogue access points.
+- [LANL Multi-Source Cyber-Security Events](https://csr.lanl.gov/data/cyber1/) - Fifty-eight consecutive days of de-identified authentication, process, flow, and DNS events from Los Alamos National Laboratory.
+- [LANL Authentication Associations](https://csr.lanl.gov/data/auth/) - Nine continuous months encompassing over 708 million enterprise user-to-computer authentication events.
+- [Canadian Institute for Cybersecurity Datasets](https://www.unb.ca/cic/datasets/index.html) - Benchmark network intrusion, DDoS, botnet, and encrypted traffic captures for intrusion detection research.
+- [KDD Cup 1999](https://archive.ics.uci.edu/dataset/130/kdd+cup+1999+data) - Foundational network intrusion detection benchmark simulating attacks inside a military network environment.
+- [NSL-KDD](https://www.unb.ca/cic/datasets/nsl.html) - Refined version of the KDD Cup 1999 dataset with duplicate records removed for balanced classifier evaluation.
+- [2017-SUEE](https://github.com/vs-uulm/2017-SUEE-data-set) - Inbound and outbound HTTP web server traffic mixed with labeled attack traces from Ulm University.
+- [CTU-13](https://www.stratosphereips.org/datasets-ctu13/) - Thirteen labeled packet captures combining real botnet command-and-control, normal user, and background traffic.
+- [NETRESEC Public PCAP Files](https://www.netresec.com/index.ashx?page=PcapFiles) - Directory of packet captures spanning network forensics, ICS/SCADA protocols, and packet injection attacks.
+- [Project Sonar](https://github.com/rapid7/sonar/wiki/UDP) - Internet-wide IPv4 protocol scan telemetry collected across recurring UDP service probes.
+- [UNSW-NB15](https://research.unsw.edu.au/projects/unsw-nb15-dataset) - Hybrid network intrusion dataset with 49 extracted flow features across nine attack categories.
 
+## Malware
 
-## 🏆 Maintainer's Choice: Featured Dataset
-- [Malware Families Catalog](https://malware-families-catalog.systemhelpdesk.com) - Curated threat intelligence dataset covering 2,900+ real-world malware families with MITRE ATT&CK technique mappings, detection signatures, YARA rules, and emergency incident containment checklists. Available via interactive web explorer, REST API, JSONL, and Parquet.
+- [EMBER2024](https://github.com/FutureComputing4AI/EMBER2024) - Static feature vectors, metadata, and labels for over 3.2 million files across six executable formats.
+- [SOREL-20M](https://github.com/sophos/SOREL-20M) - Large-scale benchmark of nearly 20 million Windows PE feature vectors, disarmed samples, and detection metadata.
+- [BODMAS](https://whyisyoung.github.io/BODMAS/) - Timestamped Windows PE malware feature vectors curated for concept drift and temporal evaluation.
+- [Malware Families Catalog](https://malware-families-catalog.systemhelpdesk.com/) - Structured dataset of 2,982 malware families and detection labels with MITRE ATT&CK mappings in JSONL, CSV, and Parquet.
+- [MalwareBazaar](https://bazaar.abuse.ch/) - Community repository providing daily malware binary samples, hash telemetry, and family tags.
+- [MalShare](https://malshare.com/) - Open malware archive offering researchers API access to live malicious binaries and daily hash feeds.
+- [theZoo](https://github.com/ytisf/theZoo) - Repository of categorized malware binaries and source code preserved for reverse engineering analysis.
+- [Stratosphere IPS Captures](https://www.stratosphereips.org/datasets-overview/) - Longitudinal network behavioral captures of real malware execution alongside benign baseline traffic.
+- [Microsoft Malware Classification Challenge](https://www.kaggle.com/c/malware-classification/data) - Disassembled hexadecimal byte representations and assembly call traces across nine Windows malware families.
 
+## Software Vulnerabilities
 
-## Datasets
-### Network traffic
-- [DEF CON CTF Network Traffic](https://www.defcon.org/html/links/dc-torrent.html) - Full PCAP network traffic from DEF CON Capture The Flag competitions. Incredible for analyzing zero-day exploits and active red-team vs. blue-team network warfare.
-- [AWID (Aegean WiFi Intrusion Dataset)](http://icsdweb.aegean.gr/awid/) - The most comprehensive public dataset specifically dedicated to wireless network intrusions. Contains millions of labeled 802.11 MAC layer frames capturing WEP/WPA cracking, rogue APs, etc.
-- [Comprehensive, Multi-Source Cyber-Security Events](https://csr.lanl.gov/data/cyber1/) - This data set represents 58 consecutive days of de-identified event data collected from five sources within Los Alamos National Laboratory's corporate, internal computer network.
-- [User-Computer Authentication Associations in Time](https://csr.lanl.gov/data/auth/) - This anonymized data set encompasses 9 continuous months and represents 708,304,516 successful authentication events from users to computers collected from the Los Alamos National Laboratory (LANL) enterprise network.
-- [Canadian Institute for Cybersecurity datasets](https://www.unb.ca/cic/datasets/index.html) - Used around the world by universities, private industry and independent researchers.
-- [KDD Cup 1999 Data](http://kdd.ics.uci.edu/databases/kddcup99/kddcup99.html) - This database contains a standard set of data to be audited, which includes a wide variety of intrusions simulated in a military network environment.
-- [NSL-KDD Dataset](https://www.unb.ca/cic/datasets/nsl.html) - Often viewed as the "corrected" version of the original KDD Cup 1999 dataset. It removes the massive number of duplicate records found in the original, providing a more rigorous benchmark.
-- [2017-SUEE-data-set](https://github.com/vs-uulm/2017-SUEE-data-set) - The data sets contain traffic in and out of the web server of the Student Union for Electrical Engineering (Fachbereichsvertretung Elektrotechnik) at Ulm University. Internal hosts are hosts from within the university network, some of them are cable bound, others connect through one of two wifi services on campus (eduroam and welcome). The data was mixed with attack traffic.
-- [CTU-13 Dataset](https://www.stratosphereips.org/datasets-ctu13/) - A Labeled Dataset with Botnet, Normal and Background traffic.
-- [PCAP files](https://www.netresec.com/index.ashx?page=PcapFiles) - Malware Traffic, Network Forensics, SCADA/ICS Network Captures, Packet Injection Attacks / Man-on-the-Side Attacks...
-- [pcapt](https://www.pcapr.net) - Big repository of PCAP files.
-- [Project Sonar](https://github.com/rapid7/sonar/wiki/UDP) - Produces multiple UDP datasets every month. This data is gathered by sending protocol-specific UDP probes across the entire IPv4 address space. The types of probes sent each week continues to expand as the project matures.
+- [National Vulnerability Database Feeds](https://nvd.nist.gov/vuln/data-feeds) - Structured JSON feeds of published CVE records with CVSS scores, CWE classifications, and CPE configurations.
+- [Juliet Test Suite](https://samate.nist.gov/SARD/test-suites/112) - NIST synthetic benchmark of over 60,000 C/C++ and Java test cases spanning 118 CWE categories.
+- [OSV](https://osv.dev/) - Distributed vulnerability database mapping precise affected version ranges across open-source package ecosystems.
 
-### Malware
-- [AndroZoo](https://androzoo.uni.lu/) - The absolute gold standard for mobile security research. Contains over 20 million Android applications (APKs) sourced from multiple markets, analyzed by dozens of anti-virus products.
-- [UNSW-NB15 data set](https://www.unsw.adfa.edu.au/unsw-canberra-cyber/cybersecurity/ADFA-NB15-Datasets/) - This data set has nine families of attacks, namely, Fuzzers, Analysis, Backdoors, DoS, Exploits, Generic, Reconnaissance, Shellcode and Worms. The Argus, Bro-IDS tools are utilised and twelve algorithms are developed to generate totally 49 features with the class label.
-- [Malware Training Sets](https://marcoramilli.blogspot.com/2016/12/malware-training-sets-machine-learning.html) - Today (please refers to blog post date) the collected classified datasets is composed by the following samples: APT1 292 Samples, Crypto 2024 Samples, Locker 434 Samples, Zeus 2014 Samples.
-- [The Drebin Dataset](https://www.sec.cs.tu-bs.de/~danarp/drebin/) - The dataset contains 5,560 applications from 179 different malware families. The samples have been collected in the period of August 2010 to October 2012 and were made available to us by the MobileSandbox project.
-- [Stratosphere IPS](https://www.stratosphereips.org/datasets-overview/) - Malware captures, Normal captures, mixed captures...
-- [Microsoft Malware Classification Challenge](https://www.kaggle.com/c/malware-classification/data) - You are provided with a set of known malware files representing a mix of 9 different families. Each malware file has an Id, a 20 character hash value uniquely identifying the file, and a Class, an integer representing one of 9 family names.
+## Web Applications
 
-### Software
-- [JavaScript Vulnerability dataset](http://www.inf.u-szeged.hu/~ferenc/papers/JSVulnerabilityDataSet/)  - Dataset constructed from the vulnerability information in public databases of the Node Security Project and the Snyk platform, and code fixing patches from GitHub.
-- [National Vulnerability Database (NVD) Data Feeds](https://nvd.nist.gov/vuln/data-feeds) - Structured JSON feeds of published CVE records with CVSS metrics, CWE classifications, and affected CPE configurations.
-- [Juliet Test Suite for C/C++ and Java](https://samate.nist.gov/SARD/test-suites/112) - NIST benchmark collection of over 60,000 synthetic test cases with labeled software weaknesses across 118 Common Weakness Enumeration (CWE) categories.
+- [PayloadsAllTheThings & Web Attack Payloads](https://github.com/foospidy/payloads) - Aggregated collection of XSS, SQL injection, path traversal, and web exploitation payload corpora.
+- [FWAF Machine Learning Dataset](https://github.com/faizann24/Fwaf-Machine-Learning-driven-Web-Application-Firewall) - Labeled corpus of benign and malicious HTTP queries for training web application firewall classifiers.
+- [Stanford Internet Research Data Repository](https://scans.io/) - Archive of internet-wide IPv4 host scans, TLS certificate censuses, and protocol handshake snapshots.
+- [OpenAppSec WAF Evaluation Dataset](https://github.com/openappsec/openappsec) - HTTP request corpus combining benign web traffic and exploit payloads for benchmarking WAF detection accuracy.
+- [Common Crawl](https://commoncrawl.org/get-started) - Petabyte-scale open repository of raw web page crawls, WARC archives, and extracted metadata.
+- [AZSecure Data Portal](https://www.azsecure-data.org/get-data.html) - Academic security research collections covering underground forums, phishing pages, and dark web artifacts.
 
-### WebApps
-- [Web Attack Payloads](https://github.com/foospidy/payloads) - A collection of web attack payloads.
-- [Machine-Learning-driven-Web-Application-Firewall](https://github.com/faizann24/Fwaf-Machine-Learning-driven-Web-Application-Firewall) - Set of good and bad queries to a web application firewall.
-- [Internet-Wide Scan Data Repository](https://scans.io/) - The Censys Projects publishes daily snapshots of what we know about each IPv4 host, Alexa Top Million website, and known X.509 certificate. These datasets contain structured, non-ephemeral JSON records that identify a host's configuration.
-- [500K HTTP Headers](https://hackertarget.com/500k-http-headers/) - Recently we crawled the Top 500K sites (as ranked by Alexa). Following requests from readers we are making available the HTTP Headers for research purposes.
-- [HTTP DATASET CSIC 2010](http://web.archive.org/web/20130924222653/http://iec.csic.es/dataset) - The HTTP dataset CSIC 2010 contains thousands of web requests automatically generated. It can be used for the testing of web attack protection systems. It was developed at the Information Security Institute of CSIC (Spanish Research National Council).
-- [OpenAppSec WAF Comparison Dataset](https://github.com/openappsec/openappsec) - A modern dataset of millions of requests and tens of thousands of malicious payloads explicitly designed to test modern WAF evasion techniques.
-- [Common Crawl](http://commoncrawl.org/the-data/get-started/) - The Common Crawl corpus contains petabytes of data collected over the last 7 years. It contains raw web page data, extracted metadata and text extractions.
-- [AZSecure-data](https://www.azsecure-data.org/get-data.html) - The AZSecure-data PORTAL currently provides access to Web forums, Internet phishing websites, Twitter data, and other data.
+## URLs and Domains
 
-### URLs & Domain Names
-- [Malicious URLs Dataset](http://www.sysnet.ucsd.edu/projects/url/) - The data set consists of about 2.4 million URLs (examples) and 3.2 million features.
-- [Feodo Tracker](https://feodotracker.abuse.ch/) - List of Feodo botnet C&C servers.
-- [URLhaus](https://urlhaus.abuse.ch/api/) - A project from abuse.ch with the goal of sharing malicious URLs that are being used for malware distribution.
-- [Alexa Top 1 Million](https://s3.amazonaws.com/alexa-static/top-1m.csv.zip) - CSV dataset with the most popular sites by Alexa.
-- [Tranco List](https://tranco-list.eu/) - The modern academic standard replacing Alexa. It provides a hardened, daily-updated ranking by aggregating Cloudflare, Chrome UX, and other sources to prevent manipulation.
-- [Cloudflare Radar Domain Rankings](https://radar.cloudflare.com/domains) - Based on live 1.1.1.1 resolver data, highly relevant for modern traffic popularity.
-- [OpenDNS Top Domains List](https://github.com/opendns/public-domain-lists) - The OpenDNS Top Domains List is the top 10,000 domain names our resolvers all over the globe are receiving queries for, sorted by popularity.
-- [StopForumSpam](https://www.stopforumspam.com/downloads) - The data provided here represents what we believe will only ever ben used to abuse. IP Addresses, domains and usernames listed here will be returned in API results as "blacklisted".
+- [UCSD Malicious URLs](https://www.sysnet.ucsd.edu/projects/url/) - Lexical and host-based feature vectors across 2.4 million benign and malicious URLs.
+- [Feodo Tracker](https://feodotracker.abuse.ch/) - Continuously updated blocklists and indicators tracking active botnet command-and-control servers.
+- [URLhaus](https://urlhaus.abuse.ch/api/) - Real-time feed and downloadable CSV/JSON dumps of URLs actively distributing malware.
+- [Tranco List](https://tranco-list.eu/) - Manipulation-resistant domain popularity ranking aggregating telemetry across multiple global resolvers.
+- [OpenDNS Public Domain Lists](https://github.com/opendns/public-domain-lists) - Sampled top-10,000 and random domain name lists derived from global recursive DNS resolver queries.
+- [StopForumSpam](https://www.stopforumspam.com/downloads) - Downloadable archives of IP addresses, domains, and email patterns associated with automated web abuse.
 
-### Host
-- [The ADFA Intrusion Detection Datasets](https://www.unsw.adfa.edu.au/unsw-canberra-cyber/cybersecurity/ADFA-IDS-Datasets/) - This dataset provides a contemporary Linux dataset for evaluation by traditional HIDS. This dataset provides a contemporary Windows dataset for evaluation by HIDS.
-- [Public Security Log Sharing Site](https://log-sharing.dreamhosters.com/) - This site contains various free shareable log samples from various systems, security and network devices, applications, etc. The logs are collected from real systems, some contain evidence of compromise and other malicious activity. Wherever possible, the logs are NOT sanitized, anonymized or modified in any way (just as they came from the logging system).
-- [Aktaion2 Data](https://github.com/jzadeh/aktaion2/tree/master/data) - The project is meant to be a learning/teaching tool on how to blend multiple security signals and behaviors into an expressive framework for intrusion detection.
+## Host and Detection Telemetry
 
-### Email
-- [The Enron Email Corpus](https://www.cs.cmu.edu/~enron/) - The absolute foundation for digital forensics, e-discovery, and insider-threat detection. Contains half a million emails from Enron executives prior to the company's collapse.
-- [SpamAssassin Public Corpus](https://spamassassin.apache.org/old/publiccorpus/) - Standard labeled dataset of thousands of historical spam and ham messages widely used for training NLP classification models and email filtering systems.
+- [OTRF Security Datasets](https://github.com/OTRF/Security-Datasets) - Pre-recorded Windows, Linux, AWS, and Azure security event logs generated from simulated adversary techniques.
+- [Splunk Attack Data](https://github.com/splunk/attack_data) - Curated datasets of endpoint, cloud, and network telemetry captured from atomic adversary simulations.
+- [SigmaHQ Rules](https://github.com/SigmaHQ/sigma) - Open, vendor-agnostic detection rule repository for SIEM log correlation and threat hunting.
+- [Public Security Log Sharing](https://log-sharing.dreamhosters.com/) - Unsanitized system, firewall, web server, and intrusion detection log samples from compromised and production hosts.
+- [Aktaion2 Data](https://github.com/jzadeh/aktaion2) - Multi-signal host and network behavioral traces for intrusion detection modeling.
+- [DDS Honeypot Collection](https://datadrivensecurity.info/blog/pages/dds-dataset-collection.html) - Multi-region AWS honeypot connection logs and domain generation algorithm (DGA) classification tables.
+- [SecRepo](https://www.secrepo.com/) - Curated archive of network logs, malware indicators, DNS captures, and system event samples.
 
-### Fraud
-- [Credit Card Fraud](https://www.kaggle.com/samkirkiles/credit-card-fraud/data) - The datasets contains transactions made by credit cards in September 2013 by european cardholders. This dataset presents transactions that occurred in two days, where we have 492 frauds out of 284,807 transactions. The dataset is highly unbalanced, the positive class (frauds) account for 0.172% of all transactions.
+## Email, Phishing, and Fraud
 
-### Honeypots
-- [DDS Dataset Collection](https://datadrivensecurity.info/blog/pages/dds-dataset-collection.html) - A tar/gzip CSV file from a collection of AWS honeypots. A zip CSV file of domains and a high level classification of dga or legit along with a subclass of either legit, cryptolocker, gox or newgoz.
-- [Threat_Research](https://github.com/JonathanPhillips/Threat_Research) - Centralized repository to dump threat research data gathered from my network of honeypots.
+- [Enron Email Corpus](https://www.cs.cmu.edu/~enron/) - Half a million corporate emails from Enron senior management used for digital forensics and insider-threat research.
+- [SpamAssassin Public Corpus](https://spamassassin.apache.org/old/publiccorpus/) - Labeled collection of spam and benign email messages with full SMTP headers for NLP filter evaluation.
+- [UCI Phishing Websites](https://archive.ics.uci.edu/dataset/327/phishing+websites) - Feature matrix of 11,055 labeled phishing and legitimate websites across 30 structural attributes.
+- [PhishTank](https://phishtank.org/) - Community-verified feed of active phishing URLs with target brand metadata and verification timestamps.
+- [OpenPhish](https://openphish.com/) - Automated phishing intelligence feed tracking zero-day credential harvesting infrastructure.
+- [Credit Card Fraud Transactions](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) - Anonymized PCA-transformed European credit card transactions containing 492 labeled frauds out of 284,807 records.
 
-### Binaries
-- [MalwareBazaar](https://bazaar.abuse.ch/) - Community-driven dataset providing access to millions of verified malware binary samples, unpacking classifications, and execution telemetry for security researchers.
-- [MalShare](https://malshare.com/) - Free malware community repository providing researchers with access to live malicious samples, unpacked binaries, and daily virus feeds.
-- [theZoo](https://github.com/ytisf/theZoo) - Open-source repository of live malware binaries and source code maintained for security analysis and reverse engineering education.
+## Passwords and Credentials
 
-### Phishing
-- [Phishing Websites Data Set](https://archive.ics.uci.edu/ml/datasets/phishing+websites#) - Benchmark dataset of 11,000+ website feature vectors designed for training machine-learning phishing classifiers.
-- [PhishTank](https://phishtank.org/) - Collaborative clearinghouse and live dataset tracking validated malicious phishing URLs, target brandings, and submission timestamps.
-- [OpenPhish](https://openphish.com/) - Real-time automated threat intelligence feed identifying zero-day phishing websites and fraudulent infrastructure.
+- [SecLists](https://github.com/danielmiessler/SecLists) - Comprehensive security assessment lists covering breached password frequencies, usernames, fuzzing payloads, and web paths.
+- [Pwned Passwords](https://haveibeenpwned.com/Passwords) - Cryptographically hashed corpus of hundreds of millions of real-world compromised passwords exposed in data breaches.
 
-### Passwords
-- [Yahoo Password Frequency Corpus](https://figshare.com/articles/Yahoo_Password_Frequency_Corpus/2057937) - This dataset includes sanitized password frequency lists collected from Yahoo in May 2011.
-- [RockYou2024](https://github.com/danielmiessler/SecLists) - A massive compilation of nearly 10 billion plaintext credentials aggregated from thousands of recent data breaches. It is the absolute standard for penetration testing wordlists.
-- [Have I Been Pwned (Pwned Passwords)](https://haveibeenpwned.com/Passwords) - The industry-standard k-anonymity dataset for checking breached credentials securely without exposing passwords.
+## Generative AI and LLM Security
 
-### MISC
-- [SecRepo](https://www.secrepo.com/) - Samples of Security Related Data.
-- [SigmaHQ Rules](https://github.com/SigmaHQ/sigma) - The open, vendor-agnostic signature format and dataset for log-based threat detection and SIEM rule engineering.
+- [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) - AI red-teaming framework including LLM jailbreak evaluation prompts and MCP/agent vulnerability fingerprints.
+- [JailbreakBench](https://github.com/JailbreakBench/jailbreakbench) - Standardized benchmark and adversarial artifact repository for evaluating LLM jailbreak attacks and defenses.
+- [HarmBench](https://github.com/centerforaisafety/HarmBench) - Automated red-teaming evaluation framework and behavior dataset for measuring frontier model refusal robustness.
+- [Garak](https://github.com/NVIDIA/garak) - LLM vulnerability scanner containing structured prompt-injection, data-leakage, and encoding attack probes.
+- [In-the-Wild Jailbreak Prompts](https://github.com/verazuo/jailbreak_llms) - Empirical dataset of 15,140 real-world user prompts including 1,405 categorized jailbreak attempts.
+- [LLM Jailbreak Taxonomy](https://github.com/zakky8/llm-jailbreak-taxonomy) - Categorized taxonomy and simulation prompts spanning 40 adversarial LLM attack patterns.
 
+## Cloud and Container Security
 
-### Generative AI & LLM Security
-- [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) - A full-stack AI red teaming platform including modern LLM jailbreak evaluation datasets, agent security scanning, and vulnerability assessments (Updated 2026).
-- [JailbreakBench](https://github.com/JailbreakBench/JailbreakBench) - The industry-standard repository for tracking state-of-the-art LLM jailbreaks and defenses. Features a continuously updated dataset of adversarial prompts.
-- [LLM Jailbreak Taxonomy & Simulation](https://github.com/zakky8/llm-jailbreak-taxonomy) - Contains a taxonomy of 40 modern adversarial attack patterns, experiment notebooks, and simulation harnesses calibrated to 2025-2026 attack success rates.
-- [Jailbreak_LLMs](https://github.com/verazuo/jailbreak_llms) - A massive, highly-cited dataset of 15,140 prompts in the wild, including 1,405 specifically categorized as jailbreak prompts.
-- [Awesome-Jailbreak-on-LLMs](https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs) - An actively maintained, curated list of research papers, defense frameworks, and detection methods for modern LLMs.
-- [CIC-SBAN Datasets 2025](https://www.unb.ca/cic/datasets/#sban-2025) - A modern dataset from the Canadian Institute for Cybersecurity focusing specifically on Large Language Model (LLM) security, prompt injection payloads, and model extraction attacks.
-- [HarmBench](https://github.com/centerforaisafety/HarmBench) - Standardized evaluation benchmark and dataset developed by the Center for AI Safety for automated red-teaming, prompt injection, and frontier LLM jailbreak defenses.
-- [Garak Payloads](https://github.com/leondz/garak) - Open-source LLM vulnerability assessment generator and probe dataset evaluating models against prompt injection, hallucination, data leakage, and system prompt extraction.
+- [Kubernetes Intrusion Dataset](https://github.com/yigitsever/kubernetes-dataset) - Host system calls and network flow captures of CVE exploits and container escapes inside Kubernetes clusters.
+- [Stratus Red Team](https://github.com/DataDog/stratus-red-team) - Granular cloud adversary emulation scenarios generating reproducible CloudTrail, Azure, and GCP attack telemetry.
 
-### Modern Malware Benchmarks
-- [EMBER2024](https://github.com/elastic/ember) - Released in 2025, this is a massive update to the original EMBER benchmark. It includes metadata, labels, and features for over 3.2 million files across six formats, specifically designed for training ML models against modern evasive malware.
-- [SOREL-20M](https://github.com/sophos/SOREL-20M) - The Sophos-ReversingLabs 20 Million dataset. Released in late 2020, this is the modern benchmark for training PE malware detection models.
-- [Malware Families Catalog](https://jordanricky1604-ship-it.github.io/malware-families-catalog) - A structured dataset of 2,900+ curated malware families with MITRE ATT&CK mapping and hunting queries. Available in JSONL and Parquet.
-- [BODMAS](https://whyisyoung.github.io/BODMAS/) - Blue Hexagon Open Dataset for Malware Analysis. Features timestamped malware samples and behavioral vectors for temporal drift analysis.
+## Software Supply Chain
 
-### Cloud & Container Security
-- [Kubernetes Dataset](https://github.com/yigitsever/kubernetes-dataset) - Network flow data of CVE exploits and container escapes in Kubernetes clusters.
-- [Cloud Monitoring Dataset](https://github.com/microsoft/cloud-monitoring-dataset) - Microsoft's massive cloud telemetry dataset for anomaly detection.
-- [Mordor](https://github.com/OTRF/mordor) - The Mordor project provides pre-recorded, high-quality security events (JSON) generated by simulated adversarial techniques, heavily featuring cloud environments (AWS/Azure).
-- [Flaws.cloud Logs](https://flaws.cloud/) - Log datasets from the famous AWS security challenges, providing real-world CloudTrail and S3 access logs of cloud compromise.
+- [OpenSSF Malicious Packages](https://github.com/ossf/malicious-packages) - OSV-formatted reports of verified malicious packages and typosquatting campaigns across npm, PyPI, crates.io, and RubyGems.
 
-### Software Supply Chain
-- [OpenSSF Malicious Packages](https://github.com/ossf/malicious-packages) - Authoritative open-source dataset by the Open Source Security Foundation cataloging verified malicious packages, supply-chain backdoors, and typo-squatting campaigns across PyPI, npm, RubyGems, and crates.io.
-- [OSV (Open Source Vulnerabilities)](https://osv.dev/) - Distributed open-source vulnerability database with precise package version ranges and machine-readable schema for open-source ecosystems.
+## Governance and Insider Threat
 
-### Governance, Risk, and Compliance (C-Suite)
-- [VERIS Community Database (VCDB)](https://github.com/vz-risk/VCDB) - A public, open-source repository of security incidents documented using the VERIS framework. This dataset powers the annual Verizon Data Breach Investigations Report (DBIR) and is critical for enterprise risk modeling.
-- [CERT Insider Threat Dataset](https://resources.sei.cmu.edu/library/asset-view.cfm?assetid=508099) - Synthetic logs of simulated malicious insider behavior within sociotechnical networks, developed by Carnegie Mellon University (SEI) for User Behavior Analytics (UBA) and insider threat training.
+- [VERIS Community Database](https://github.com/vz-risk/VCDB) - Structured JSON repository of thousands of publicly disclosed security incidents encoded in the VERIS schema.
+- [CERT Insider Threat Test Dataset](https://www.sei.cmu.edu/library/insider-threat-test-dataset/) - Synthetic enterprise activity logs modeling data exfiltration, sabotage, and masquerading insider scenarios.
 
-### Web3 & Smart Contracts
-- [FORGE-Artifacts](https://github.com/shenyimings/FORGE-Artifacts) - High-quality curated dataset of smart contract audits and vulnerabilities constructed via LLMs.
-- [Smart Contract Vuln Dataset](https://github.com/CoderDamien/smart-contract-vuln-dataset) - Large-scale Solidity dataset with line-level annotations.
-- [SCV-List](https://github.com/sirhashalot/SCV-List) - Focuses on advanced, unconventional vulnerabilities in DeFi protocols.
+## IoT and ICS Security
 
-### Automotive & IoT Security
-- [IoT-23 Dataset](https://www.stratosphereips.org/datasets-iot23) - A massive benchmark consisting of 20 malicious PCAP captures of real IoT malware (like Mirai and Torii) executing on actual IoT hardware, plus 3 benign captures.
-- [CIC-YNU-IoTMal 2026](https://www.unb.ca/cic/datasets/iotmal-2026.html) - A state-of-the-art IoT malware dataset capturing network traffic and host-based telemetry for emerging IoT threats in edge environments.
+- [IoT-23](https://www.stratosphereips.org/datasets-iot23) - Twenty malicious and three benign packet captures of real IoT malware executing on smart-home hardware.
+- [CICIoT2023](https://www.unb.ca/cic/datasets/iotdataset-2023.html) - Real-time IoT attack benchmark featuring 33 attack types executed across a topology of 105 IoT devices.
+- [HAI Security Dataset](https://github.com/icsdataset/hai) - Industrial control system time-series telemetry collected from a hardware-in-the-loop turbine, boiler, and water-treatment testbed.
+- [WUSTL-IIOT](https://www.cse.wustl.edu/~jain/iiot/) - Industrial IoT testbed network telemetry capturing reconnaissance, command injection, and backdoor attacks.
 
-### Threat Intelligence & Vulnerability Data
-- [CISA Known Exploited Vulnerabilities (KEV) Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) - The authoritative, constantly updated dataset of CVEs that carry active, real-world exploitation evidence. Essential for vulnerability prioritization research.
-- [EPSS (Exploit Prediction Scoring System)](https://www.first.org/epss/) - Machine-learning model scores estimating the daily probability that a software vulnerability will be exploited in the wild.
-- [ThreatFox](https://threatfox.abuse.ch/) - Community-driven database sharing Indicators of Compromise (IOCs) including C2 domains, IP addresses, and payload hashes directly associated with active malware families.
-- [Cybersecurity Attacks & Defense Dataset 2026](https://www.kaggle.com/datasets) - A curated Kaggle dataset aggregating real-world threat data from 2024–2026, including malicious domains, IPs, and CVE exploit patterns.
+## Threat Intelligence
 
-### ICS & Critical Infrastructure Security
-- [HAI (HIL-based Augmented ICS) Security Dataset](https://github.com/icsdataset/hai) - Industrial control system operational data collected from a testbed augmented with Hardware-In-the-Loop (HIL) simulators. Contains multiple attack scenarios.
-- [WUSTL-IIOT Dataset](https://www.cse.wustl.edu/~jain/iiot/) - A dataset specifically built to emulate real-world industrial systems, focusing on reconnaissance attacks and network scanning in ICS testbeds.
+- [CISA Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) - Machine-readable JSON/CSV feed of CVEs confirmed to be actively exploited in the wild.
+- [EPSS](https://www.first.org/epss/) - Daily probability scores estimating the likelihood of wild exploitation for published software vulnerabilities.
+- [ThreatFox](https://threatfox.abuse.ch/) - Structured database of indicators of compromise linking C2 endpoints and payload hashes to malware families.
 
-### Deepfake & Synthetic Media Detection
-- [DeepfakeBench](https://github.com/SCLBD/DeepfakeBench) - A comprehensive benchmark dataset containing state-of-the-art (SOTA) image and video detection methods for standardized evaluation.
-- [FaceForensics++](https://github.com/ondyari/FaceForensics) - One of the most common datasets, consisting of 1,000 original videos manipulated using Deepfakes, Face2Face, FaceSwap, and NeuralTextures.
-- [Celeb-DF (v2)](https://github.com/yuezunli/celeb-deepfakeforensics) - A large-scale, high-quality dataset containing 590 real videos and 5,639 deepfake videos, known for being extremely challenging due to high visual quality.
+## Deepfake and Synthetic Media
+
+- [DeepfakeBench](https://github.com/SCLBD/DeepfakeBench) - Standardized training and evaluation benchmark unifying deepfake image and video manipulation datasets.
+- [FaceForensics++](https://github.com/ondyari/FaceForensics) - Facial manipulation video benchmark comprising 1,000 source sequences altered via Deepfakes, Face2Face, FaceSwap, and NeuralTextures.
+- [Celeb-DF](https://github.com/yuezunli/celeb-deepfakeforensics) - High-resolution synthetic video forensics benchmark containing 590 real celebrity videos and 5,639 deepfake sequences.
 
 ## Contributing
 
@@ -181,7 +142,6 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 
 ## Footnotes
 
-- [Interactive Searchable Version](https://jordanricky1604-ship-it.github.io/awesome-cybersecurity-datasets/) - Web catalog and search interface.
-- [Hugging Face Dataset Mirror](https://huggingface.co/Jordan123234) - Machine learning parquet exports.
-- [Kaggle Dataset Mirror](https://www.kaggle.com/rickyjordan) - Tabular benchmarks and CSV datasets.
-- [Dev.to Technical Guides](https://dev.to/jordanricky1604-ship-it) - Threat research and dataset tutorials.
+- [Interactive Web Catalog](https://jordanricky1604-ship-it.github.io/awesome-cybersecurity-datasets/) - Searchable browser interface for filtering datasets by category.
+- [Hugging Face Mirror](https://huggingface.co/datasets/Jordan123234/awesome-cybersecurity-datasets) - Machine-readable dataset index on Hugging Face.
+- [Kaggle Mirror](https://www.kaggle.com/datasets/jordanricky1604shipit/awesome-cybersecurity-datasets) - Tabular JSON dataset mirror on Kaggle.
