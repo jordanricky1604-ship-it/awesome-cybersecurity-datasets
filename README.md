@@ -19,7 +19,7 @@
 ## Network Traffic
 
 - [AWID](https://icsdweb.aegean.gr/awid/) - Labeled 802.11 Wi-Fi MAC-layer frame captures covering WEP/WPA attacks and rogue access points.
-- [LANL Multi-Source Cyber-Security Events](https://csr.lanl.gov/data/cyber1/) - Fifty-eight consecutive days of de-identified authentication, process, flow, and DNS events from Los Alamos National Laboratory.
+- [LANL Multi-Source Cybersecurity Events](https://csr.lanl.gov/data/cyber1/) - Fifty-eight consecutive days of de-identified authentication, process, flow, and DNS events from Los Alamos National Laboratory.
 - [LANL Authentication Associations](https://csr.lanl.gov/data/auth/) - Nine continuous months encompassing over 708 million enterprise user-to-computer authentication events.
 - [Canadian Institute for Cybersecurity](https://www.unb.ca/cic/datasets/index.html) - Network intrusion, DDoS, botnet, and encrypted traffic captures for intrusion detection evaluation.
 - [KDD Cup 1999](https://archive.ics.uci.edu/dataset/130/kdd+cup+1999+data) - Network intrusion detection records simulating attacks inside a military network environment.

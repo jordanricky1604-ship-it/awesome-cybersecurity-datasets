@@ -1,9 +1,0 @@
-title: Awesome Cybersecurity Datasets
-description: Evaluating threat detection, intrusion analysis, and security defenses using empirical network, host, malware, and vulnerability data.
-theme: jekyll-theme-minimal
-url: "https://jordanricky1604-ship-it.github.io"
-baseurl: "/awesome-cybersecurity-datasets"
-
-plugins:
-  - jekyll-seo-tag
-  - jekyll-sitemap

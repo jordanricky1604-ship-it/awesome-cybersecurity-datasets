@@ -6,7 +6,7 @@
     "category": "Network Traffic"
   },
   {
-    "name": "LANL Multi-Source Cyber-Security Events",
+    "name": "LANL Multi-Source Cybersecurity Events",
     "url": "https://csr.lanl.gov/data/cyber1/",
     "description": "Fifty-eight consecutive days of de-identified authentication, process, flow, and DNS events from Los Alamos National Laboratory.",
     "category": "Network Traffic"

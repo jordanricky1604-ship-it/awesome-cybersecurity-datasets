@@ -1,17 +1,17 @@
 name: Submit a New Dataset
-description: Add a new awesome dataset to the 2026 Authoritative Fork
+description: Propose an empirical cybersecurity dataset for inclusion
 title: "[Dataset]: <Dataset Name>"
 labels: ["dataset-submission"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for contributing to the actively maintained 2026 Awesome Cybersecurity Datasets repository! Please provide the details below so we can validate the link and add it to the Interactive Web App.
+        Thank you for proposing a dataset! Please ensure the URL uses HTTPS, resolves without redirects, and points directly to an empirical dataset or repository rather than a CLI tool or commercial product page.
   - type: input
     id: dataset-name
     attributes:
       label: Dataset Name
-      description: The official name of the dataset.
+      description: Official name of the dataset.
       placeholder: e.g. SOREL-20M
     validations:
       required: true
@@ -19,7 +19,7 @@ body:
     id: dataset-url
     attributes:
       label: Dataset URL
-      description: A direct, working link to the dataset or its repository.
+      description: Canonical HTTPS URL to the dataset or repository.
       placeholder: https://github.com/...
     validations:
       required: true
@@ -27,33 +27,26 @@ body:
     id: category
     attributes:
       label: Category
-      description: Select the most appropriate category for this dataset.
+      description: Select the most appropriate category.
       options:
-        - Network traffic
+        - Network Traffic
         - Malware
-        - WebApps
-        - Software
-        - URLs & Domain Names
-        - Host
-        - Email
-        - Fraud
-        - Honeypots
-        - Binaries
-        - Phishing
-        - Passwords
-        - Generative AI & LLM Security
-        - Modern Malware Benchmarks
-        - Cloud & Container Security
-        - Software Supply Chain
-        - Governance, Risk, and Compliance (C-Suite)
-        - MISC
+        - Software and Supply Chain Vulnerabilities
+        - Web Applications
+        - URLs and Domains
+        - Host and Cloud Telemetry
+        - Email, Phishing, and Credentials
+        - Generative AI and LLM Security
+        - IoT and ICS Security
+        - Threat Intelligence and Incident Data
+        - Deepfake and Synthetic Media
     validations:
       required: true
   - type: textarea
     id: description
     attributes:
       label: Description
-      description: Provide a 1-2 sentence description of what the dataset contains and why it's useful for threat research.
-      placeholder: Describe the dataset...
+      description: Succinct, single-sentence objective description ending with a period.
+      placeholder: Describe what empirical data the dataset contains...
     validations:
       required: true

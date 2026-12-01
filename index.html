@@ -1,18 +1,14 @@
----
-title: Awesome Cybersecurity Datasets
-layout: null
----
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Awesome Cybersecurity Datasets</title>
-    <meta name="description" content="An actively maintained, zero-dead-link directory of state-of-the-art cybersecurity datasets for threat research, LLM security, and network forensics.">
+    <meta name="description" content="Evaluating threat detection, intrusion analysis, and security defenses using empirical network, host, malware, and vulnerability data.">
     
     <!-- Open Graph Data -->
     <meta property="og:title" content="Awesome Cybersecurity Datasets">
-    <meta property="og:description" content="State-of-the-art cybersecurity datasets for modern threat research.">
+    <meta property="og:description" content="Evaluating threat detection, intrusion analysis, and security defenses using empirical network, host, malware, and vulnerability data.">
     <meta property="og:url" content="https://jordanricky1604-ship-it.github.io/awesome-cybersecurity-datasets/">
     
     <!-- Google Fonts & Icons -->
@@ -25,7 +21,7 @@ layout: null
       "@context": "https://schema.org",
       "@type": "ItemList",
       "name": "Awesome Cybersecurity Datasets",
-      "description": "State-of-the-art cybersecurity datasets.",
+      "description": "Evaluating threat detection, intrusion analysis, and security defenses using empirical network, host, malware, and vulnerability data.",
       "url": "https://jordanricky1604-ship-it.github.io/awesome-cybersecurity-datasets/",
       "publisher": {
         "@type": "Organization",
@@ -229,12 +225,7 @@ layout: null
         .then(data => {
             allDatasets = data;
             
-            // We want to force 'State of the Art (2026)' to the front, then alphabetical
-            allDatasets.sort((a, b) => {
-                if (a.category === 'State of the Art (2026)') return -1;
-                if (b.category === 'State of the Art (2026)') return 1;
-                return a.name.localeCompare(b.name);
-            });
+            allDatasets.sort((a, b) => a.name.localeCompare(b.name));
             
             if (document.getElementById('countBadge')) {
                 document.getElementById('countBadge').innerHTML = '<i class="fa-solid fa-database"></i> ' + allDatasets.length + ' Curated Datasets';
