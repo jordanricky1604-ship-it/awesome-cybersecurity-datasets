@@ -2,7 +2,7 @@
   {
     "name": "AWID",
     "url": "https://icsdweb.aegean.gr/awid/",
-    "description": "Labeled 802.11 wireless MAC-layer frame captures covering WEP/WPA attacks and rogue access points.",
+    "description": "Labeled 802.11 Wi-Fi MAC-layer frame captures covering WEP/WPA attacks and rogue access points.",
     "category": "Network Traffic"
   },
   {
@@ -18,27 +18,21 @@
     "category": "Network Traffic"
   },
   {
-    "name": "Canadian Institute for Cybersecurity Datasets",
+    "name": "Canadian Institute for Cybersecurity",
     "url": "https://www.unb.ca/cic/datasets/index.html",
-    "description": "Benchmark network intrusion, DDoS, botnet, and encrypted traffic captures for intrusion detection research.",
+    "description": "Network intrusion, DDoS, botnet, and encrypted traffic captures for intrusion detection evaluation.",
     "category": "Network Traffic"
   },
   {
     "name": "KDD Cup 1999",
     "url": "https://archive.ics.uci.edu/dataset/130/kdd+cup+1999+data",
-    "description": "Foundational network intrusion detection benchmark simulating attacks inside a military network environment.",
+    "description": "Network intrusion detection records simulating attacks inside a military network environment.",
     "category": "Network Traffic"
   },
   {
     "name": "NSL-KDD",
     "url": "https://www.unb.ca/cic/datasets/nsl.html",
-    "description": "Refined version of the KDD Cup 1999 dataset with duplicate records removed for balanced classifier evaluation.",
-    "category": "Network Traffic"
-  },
-  {
-    "name": "2017-SUEE",
-    "url": "https://github.com/vs-uulm/2017-SUEE-data-set",
-    "description": "Inbound and outbound HTTP web server traffic mixed with labeled attack traces from Ulm University.",
+    "description": "Deduplicated refinement of KDD Cup 1999 records for balanced intrusion classifier evaluation.",
     "category": "Network Traffic"
   },
   {
@@ -50,19 +44,13 @@
   {
     "name": "NETRESEC Public PCAP Files",
     "url": "https://www.netresec.com/index.ashx?page=PcapFiles",
-    "description": "Directory of packet captures spanning network forensics, ICS/SCADA protocols, and packet injection attacks.",
-    "category": "Network Traffic"
-  },
-  {
-    "name": "Project Sonar",
-    "url": "https://github.com/rapid7/sonar/wiki/UDP",
-    "description": "Internet-wide IPv4 protocol scan telemetry collected across recurring UDP service probes.",
+    "description": "Packet captures spanning network forensics, ICS/SCADA protocols, and packet injection attacks.",
     "category": "Network Traffic"
   },
   {
     "name": "UNSW-NB15",
     "url": "https://research.unsw.edu.au/projects/unsw-nb15-dataset",
-    "description": "Hybrid network intrusion dataset with 49 extracted flow features across nine attack categories.",
+    "description": "Hybrid network intrusion traffic with 49 extracted flow features across nine attack categories.",
     "category": "Network Traffic"
   },
   {
@@ -74,37 +62,37 @@
   {
     "name": "SOREL-20M",
     "url": "https://github.com/sophos/SOREL-20M",
-    "description": "Large-scale benchmark of nearly 20 million Windows PE feature vectors, disarmed samples, and detection metadata.",
+    "description": "Nearly 20 million Windows PE feature vectors, disarmed samples, and detection metadata.",
     "category": "Malware"
   },
   {
     "name": "BODMAS",
     "url": "https://whyisyoung.github.io/BODMAS/",
-    "description": "Timestamped Windows PE malware feature vectors curated for concept drift and temporal evaluation.",
+    "description": "Timestamped Windows PE malware feature vectors curated for concept drift and temporal analysis.",
     "category": "Malware"
   },
   {
     "name": "Malware Families Catalog",
     "url": "https://malware-families-catalog.systemhelpdesk.com/",
-    "description": "Structured dataset of 2,982 malware families and detection labels with MITRE ATT&CK mappings in JSONL, CSV, and Parquet.",
+    "description": "Structured records for 2,982 malware families and detection labels with MITRE ATT&CK mappings in JSONL, CSV, and Parquet.",
     "category": "Malware"
   },
   {
     "name": "MalwareBazaar",
     "url": "https://bazaar.abuse.ch/",
-    "description": "Community repository providing daily malware binary samples, hash telemetry, and family tags.",
+    "description": "Daily malware binary samples, cryptographic hash telemetry, and family classifications.",
     "category": "Malware"
   },
   {
     "name": "MalShare",
     "url": "https://malshare.com/",
-    "description": "Open malware archive offering researchers API access to live malicious binaries and daily hash feeds.",
+    "description": "Open archive providing API access to live malicious binaries and daily hash feeds.",
     "category": "Malware"
   },
   {
     "name": "theZoo",
     "url": "https://github.com/ytisf/theZoo",
-    "description": "Repository of categorized malware binaries and source code preserved for reverse engineering analysis.",
+    "description": "Categorized malware binaries and source code preserved for reverse engineering analysis.",
     "category": "Malware"
   },
   {
@@ -114,7 +102,7 @@
     "category": "Malware"
   },
   {
-    "name": "Microsoft Malware Classification Challenge",
+    "name": "Microsoft Malware Classification",
     "url": "https://www.kaggle.com/c/malware-classification/data",
     "description": "Disassembled hexadecimal byte representations and assembly call traces across nine Windows malware families.",
     "category": "Malware"
@@ -123,54 +111,54 @@
     "name": "National Vulnerability Database Feeds",
     "url": "https://nvd.nist.gov/vuln/data-feeds",
     "description": "Structured JSON feeds of published CVE records with CVSS scores, CWE classifications, and CPE configurations.",
-    "category": "Software Vulnerabilities"
+    "category": "Software and Supply Chain Vulnerabilities"
   },
   {
     "name": "Juliet Test Suite",
     "url": "https://samate.nist.gov/SARD/test-suites/112",
-    "description": "NIST synthetic benchmark of over 60,000 C/C++ and Java test cases spanning 118 CWE categories.",
-    "category": "Software Vulnerabilities"
+    "description": "Over 60,000 synthetic C/C++ and Java test cases spanning 118 CWE categories from NIST.",
+    "category": "Software and Supply Chain Vulnerabilities"
   },
   {
     "name": "OSV",
     "url": "https://osv.dev/",
-    "description": "Distributed vulnerability database mapping precise affected version ranges across open-source package ecosystems.",
-    "category": "Software Vulnerabilities"
+    "description": "Distributed vulnerability records mapping affected version ranges across open-source package ecosystems.",
+    "category": "Software and Supply Chain Vulnerabilities"
   },
   {
-    "name": "PayloadsAllTheThings & Web Attack Payloads",
-    "url": "https://github.com/foospidy/payloads",
-    "description": "Aggregated collection of XSS, SQL injection, path traversal, and web exploitation payload corpora.",
+    "name": "OpenSSF Malicious Packages",
+    "url": "https://github.com/ossf/malicious-packages",
+    "description": "OSV-formatted reports of verified malicious packages and typosquatting campaigns across npm, PyPI, crates.io, and RubyGems.",
+    "category": "Software and Supply Chain Vulnerabilities"
+  },
+  {
+    "name": "PayloadsAllTheThings",
+    "url": "https://github.com/swisskyrepo/PayloadsAllTheThings",
+    "description": "Web application exploitation payloads and bypass strings across SQL injection, XSS, SSRF, and path traversal.",
     "category": "Web Applications"
   },
   {
-    "name": "FWAF Machine Learning Dataset",
+    "name": "Web Attack Payloads",
+    "url": "https://github.com/foospidy/payloads",
+    "description": "Aggregated web exploitation payload files compiled from fuzzing and security testing collections.",
+    "category": "Web Applications"
+  },
+  {
+    "name": "FWAF HTTP Queries",
     "url": "https://github.com/faizann24/Fwaf-Machine-Learning-driven-Web-Application-Firewall",
-    "description": "Labeled corpus of benign and malicious HTTP queries for training web application firewall classifiers.",
+    "description": "Labeled benign and malicious HTTP request strings for training web application firewall classifiers.",
     "category": "Web Applications"
   },
   {
     "name": "Stanford Internet Research Data Repository",
     "url": "https://scans.io/",
-    "description": "Archive of internet-wide IPv4 host scans, TLS certificate censuses, and protocol handshake snapshots.",
-    "category": "Web Applications"
-  },
-  {
-    "name": "OpenAppSec WAF Evaluation Dataset",
-    "url": "https://github.com/openappsec/openappsec",
-    "description": "HTTP request corpus combining benign web traffic and exploit payloads for benchmarking WAF detection accuracy.",
-    "category": "Web Applications"
-  },
-  {
-    "name": "Common Crawl",
-    "url": "https://commoncrawl.org/get-started",
-    "description": "Petabyte-scale open repository of raw web page crawls, WARC archives, and extracted metadata.",
+    "description": "Internet-wide IPv4 host scans, TLS certificate censuses, and protocol handshake snapshots.",
     "category": "Web Applications"
   },
   {
     "name": "AZSecure Data Portal",
     "url": "https://www.azsecure-data.org/get-data.html",
-    "description": "Academic security research collections covering underground forums, phishing pages, and dark web artifacts.",
+    "description": "Academic collections covering underground security forums, phishing pages, and dark web artifacts.",
     "category": "Web Applications"
   },
   {
@@ -182,188 +170,134 @@
   {
     "name": "Feodo Tracker",
     "url": "https://feodotracker.abuse.ch/",
-    "description": "Continuously updated blocklists and indicators tracking active botnet command-and-control servers.",
+    "description": "Blocklists and network indicators tracking active botnet command-and-control servers.",
     "category": "URLs and Domains"
   },
   {
     "name": "URLhaus",
     "url": "https://urlhaus.abuse.ch/api/",
-    "description": "Real-time feed and downloadable CSV/JSON dumps of URLs actively distributing malware.",
+    "description": "Downloadable CSV and JSON feeds of URLs actively distributing malware.",
     "category": "URLs and Domains"
   },
   {
     "name": "Tranco List",
     "url": "https://tranco-list.eu/",
-    "description": "Manipulation-resistant domain popularity ranking aggregating telemetry across multiple global resolvers.",
+    "description": "Manipulation-resistant domain popularity rankings aggregating telemetry across global DNS resolvers.",
     "category": "URLs and Domains"
   },
   {
     "name": "OpenDNS Public Domain Lists",
     "url": "https://github.com/opendns/public-domain-lists",
-    "description": "Sampled top-10,000 and random domain name lists derived from global recursive DNS resolver queries.",
+    "description": "Sampled top-10,000 and random domain name lists derived from global recursive DNS queries.",
     "category": "URLs and Domains"
   },
   {
     "name": "StopForumSpam",
     "url": "https://www.stopforumspam.com/downloads",
-    "description": "Downloadable archives of IP addresses, domains, and email patterns associated with automated web abuse.",
+    "description": "Downloadable archives of IP addresses, domains, and email patterns linked to automated web abuse.",
     "category": "URLs and Domains"
   },
   {
     "name": "OTRF Security Datasets",
     "url": "https://github.com/OTRF/Security-Datasets",
     "description": "Pre-recorded Windows, Linux, AWS, and Azure security event logs generated from simulated adversary techniques.",
-    "category": "Host and Detection Telemetry"
+    "category": "Host and Cloud Telemetry"
   },
   {
     "name": "Splunk Attack Data",
     "url": "https://github.com/splunk/attack_data",
-    "description": "Curated datasets of endpoint, cloud, and network telemetry captured from atomic adversary simulations.",
-    "category": "Host and Detection Telemetry"
-  },
-  {
-    "name": "SigmaHQ Rules",
-    "url": "https://github.com/SigmaHQ/sigma",
-    "description": "Open, vendor-agnostic detection rule repository for SIEM log correlation and threat hunting.",
-    "category": "Host and Detection Telemetry"
+    "description": "Endpoint, cloud, and network log captures recorded from atomic adversary simulations.",
+    "category": "Host and Cloud Telemetry"
   },
   {
     "name": "Public Security Log Sharing",
     "url": "https://log-sharing.dreamhosters.com/",
     "description": "Unsanitized system, firewall, web server, and intrusion detection log samples from compromised and production hosts.",
-    "category": "Host and Detection Telemetry"
+    "category": "Host and Cloud Telemetry"
   },
   {
     "name": "Aktaion2 Data",
     "url": "https://github.com/jzadeh/aktaion2",
     "description": "Multi-signal host and network behavioral traces for intrusion detection modeling.",
-    "category": "Host and Detection Telemetry"
+    "category": "Host and Cloud Telemetry"
   },
   {
     "name": "DDS Honeypot Collection",
     "url": "https://datadrivensecurity.info/blog/pages/dds-dataset-collection.html",
-    "description": "Multi-region AWS honeypot connection logs and domain generation algorithm (DGA) classification tables.",
-    "category": "Host and Detection Telemetry"
+    "description": "Multi-region AWS honeypot connection logs and domain generation algorithm classification tables.",
+    "category": "Host and Cloud Telemetry"
   },
   {
     "name": "SecRepo",
     "url": "https://www.secrepo.com/",
     "description": "Curated archive of network logs, malware indicators, DNS captures, and system event samples.",
-    "category": "Host and Detection Telemetry"
+    "category": "Host and Cloud Telemetry"
   },
   {
     "name": "Enron Email Corpus",
     "url": "https://www.cs.cmu.edu/~enron/",
-    "description": "Half a million corporate emails from Enron senior management used for digital forensics and insider-threat research.",
-    "category": "Email, Phishing, and Fraud"
+    "description": "Half a million corporate emails from Enron senior management used for digital forensics and insider-threat analysis.",
+    "category": "Email, Phishing, and Credentials"
   },
   {
     "name": "SpamAssassin Public Corpus",
     "url": "https://spamassassin.apache.org/old/publiccorpus/",
-    "description": "Labeled collection of spam and benign email messages with full SMTP headers for NLP filter evaluation.",
-    "category": "Email, Phishing, and Fraud"
+    "description": "Labeled spam and benign email messages with full SMTP headers for filter evaluation.",
+    "category": "Email, Phishing, and Credentials"
   },
   {
     "name": "UCI Phishing Websites",
     "url": "https://archive.ics.uci.edu/dataset/327/phishing+websites",
     "description": "Feature matrix of 11,055 labeled phishing and legitimate websites across 30 structural attributes.",
-    "category": "Email, Phishing, and Fraud"
+    "category": "Email, Phishing, and Credentials"
   },
   {
     "name": "PhishTank",
     "url": "https://phishtank.org/",
     "description": "Community-verified feed of active phishing URLs with target brand metadata and verification timestamps.",
-    "category": "Email, Phishing, and Fraud"
+    "category": "Email, Phishing, and Credentials"
   },
   {
     "name": "OpenPhish",
     "url": "https://openphish.com/",
     "description": "Automated phishing intelligence feed tracking zero-day credential harvesting infrastructure.",
-    "category": "Email, Phishing, and Fraud"
+    "category": "Email, Phishing, and Credentials"
   },
   {
     "name": "Credit Card Fraud Transactions",
     "url": "https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud",
     "description": "Anonymized PCA-transformed European credit card transactions containing 492 labeled frauds out of 284,807 records.",
-    "category": "Email, Phishing, and Fraud"
+    "category": "Email, Phishing, and Credentials"
   },
   {
     "name": "SecLists",
     "url": "https://github.com/danielmiessler/SecLists",
-    "description": "Comprehensive security assessment lists covering breached password frequencies, usernames, fuzzing payloads, and web paths.",
-    "category": "Passwords and Credentials"
+    "description": "Breached password frequency lists, usernames, fuzzing payloads, and web discovery wordlists.",
+    "category": "Email, Phishing, and Credentials"
   },
   {
     "name": "Pwned Passwords",
     "url": "https://haveibeenpwned.com/Passwords",
-    "description": "Cryptographically hashed corpus of hundreds of millions of real-world compromised passwords exposed in data breaches.",
-    "category": "Passwords and Credentials"
-  },
-  {
-    "name": "AI-Infra-Guard",
-    "url": "https://github.com/Tencent/AI-Infra-Guard",
-    "description": "AI red-teaming framework including LLM jailbreak evaluation prompts and MCP/agent vulnerability fingerprints.",
-    "category": "Generative AI and LLM Security"
+    "description": "Cryptographically hashed corpus of hundreds of millions of compromised passwords exposed in data breaches.",
+    "category": "Email, Phishing, and Credentials"
   },
   {
     "name": "JailbreakBench",
     "url": "https://github.com/JailbreakBench/jailbreakbench",
-    "description": "Standardized benchmark and adversarial artifact repository for evaluating LLM jailbreak attacks and defenses.",
+    "description": "Standardized adversarial prompt and artifact repository for evaluating LLM jailbreak attacks and defenses.",
     "category": "Generative AI and LLM Security"
   },
   {
     "name": "HarmBench",
     "url": "https://github.com/centerforaisafety/HarmBench",
-    "description": "Automated red-teaming evaluation framework and behavior dataset for measuring frontier model refusal robustness.",
-    "category": "Generative AI and LLM Security"
-  },
-  {
-    "name": "Garak",
-    "url": "https://github.com/NVIDIA/garak",
-    "description": "LLM vulnerability scanner containing structured prompt-injection, data-leakage, and encoding attack probes.",
+    "description": "Adversarial behavior prompts and evaluation cases for measuring frontier model refusal robustness.",
     "category": "Generative AI and LLM Security"
   },
   {
     "name": "In-the-Wild Jailbreak Prompts",
     "url": "https://github.com/verazuo/jailbreak_llms",
-    "description": "Empirical dataset of 15,140 real-world user prompts including 1,405 categorized jailbreak attempts.",
+    "description": "Empirical collection of 15,140 real-world user prompts including 1,405 categorized jailbreak attempts.",
     "category": "Generative AI and LLM Security"
-  },
-  {
-    "name": "LLM Jailbreak Taxonomy",
-    "url": "https://github.com/zakky8/llm-jailbreak-taxonomy",
-    "description": "Categorized taxonomy and simulation prompts spanning 40 adversarial LLM attack patterns.",
-    "category": "Generative AI and LLM Security"
-  },
-  {
-    "name": "Kubernetes Intrusion Dataset",
-    "url": "https://github.com/yigitsever/kubernetes-dataset",
-    "description": "Host system calls and network flow captures of CVE exploits and container escapes inside Kubernetes clusters.",
-    "category": "Cloud and Container Security"
-  },
-  {
-    "name": "Stratus Red Team",
-    "url": "https://github.com/DataDog/stratus-red-team",
-    "description": "Granular cloud adversary emulation scenarios generating reproducible CloudTrail, Azure, and GCP attack telemetry.",
-    "category": "Cloud and Container Security"
-  },
-  {
-    "name": "OpenSSF Malicious Packages",
-    "url": "https://github.com/ossf/malicious-packages",
-    "description": "OSV-formatted reports of verified malicious packages and typosquatting campaigns across npm, PyPI, crates.io, and RubyGems.",
-    "category": "Software Supply Chain"
-  },
-  {
-    "name": "VERIS Community Database",
-    "url": "https://github.com/vz-risk/VCDB",
-    "description": "Structured JSON repository of thousands of publicly disclosed security incidents encoded in the VERIS schema.",
-    "category": "Governance and Insider Threat"
-  },
-  {
-    "name": "CERT Insider Threat Test Dataset",
-    "url": "https://www.sei.cmu.edu/library/insider-threat-test-dataset/",
-    "description": "Synthetic enterprise activity logs modeling data exfiltration, sabotage, and masquerading insider scenarios.",
-    "category": "Governance and Insider Threat"
   },
   {
     "name": "IoT-23",
@@ -374,13 +308,13 @@
   {
     "name": "CICIoT2023",
     "url": "https://www.unb.ca/cic/datasets/iotdataset-2023.html",
-    "description": "Real-time IoT attack benchmark featuring 33 attack types executed across a topology of 105 IoT devices.",
+    "description": "Real-time IoT attack traffic featuring 33 attack types executed across a topology of 105 IoT devices.",
     "category": "IoT and ICS Security"
   },
   {
-    "name": "HAI Security Dataset",
+    "name": "HAI Security",
     "url": "https://github.com/icsdataset/hai",
-    "description": "Industrial control system time-series telemetry collected from a hardware-in-the-loop turbine, boiler, and water-treatment testbed.",
+    "description": "Industrial control system time-series telemetry from a hardware-in-the-loop turbine, boiler, and water-treatment testbed.",
     "category": "IoT and ICS Security"
   },
   {
@@ -390,39 +324,57 @@
     "category": "IoT and ICS Security"
   },
   {
-    "name": "CISA Known Exploited Vulnerabilities Catalog",
+    "name": "MITRE ATT&CK STIX Data",
+    "url": "https://github.com/mitre-attack/attack-stix-data",
+    "description": "Machine-readable STIX 2.1 bundles mapping enterprise, mobile, and ICS adversary tactics, techniques, and software.",
+    "category": "Threat Intelligence and Incident Data"
+  },
+  {
+    "name": "CISA Known Exploited Vulnerabilities",
     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "description": "Machine-readable JSON/CSV feed of CVEs confirmed to be actively exploited in the wild.",
-    "category": "Threat Intelligence"
+    "description": "Machine-readable JSON and CSV feed of CVEs confirmed to be actively exploited in the wild.",
+    "category": "Threat Intelligence and Incident Data"
   },
   {
     "name": "EPSS",
     "url": "https://www.first.org/epss/",
     "description": "Daily probability scores estimating the likelihood of wild exploitation for published software vulnerabilities.",
-    "category": "Threat Intelligence"
+    "category": "Threat Intelligence and Incident Data"
   },
   {
     "name": "ThreatFox",
     "url": "https://threatfox.abuse.ch/",
-    "description": "Structured database of indicators of compromise linking C2 endpoints and payload hashes to malware families.",
-    "category": "Threat Intelligence"
+    "description": "Indicators of compromise linking command-and-control endpoints and payload hashes to malware families.",
+    "category": "Threat Intelligence and Incident Data"
+  },
+  {
+    "name": "VERIS Community Database",
+    "url": "https://github.com/vz-risk/VCDB",
+    "description": "Structured JSON records of thousands of publicly disclosed security incidents encoded in the VERIS schema.",
+    "category": "Threat Intelligence and Incident Data"
+  },
+  {
+    "name": "CERT Insider Threat Test Data",
+    "url": "https://www.sei.cmu.edu/library/insider-threat-test-dataset/",
+    "description": "Synthetic enterprise activity logs modeling data exfiltration, sabotage, and masquerading insider scenarios.",
+    "category": "Threat Intelligence and Incident Data"
   },
   {
     "name": "DeepfakeBench",
     "url": "https://github.com/SCLBD/DeepfakeBench",
-    "description": "Standardized training and evaluation benchmark unifying deepfake image and video manipulation datasets.",
+    "description": "Unified training and evaluation facial manipulation images and videos across standardized detection tasks.",
     "category": "Deepfake and Synthetic Media"
   },
   {
     "name": "FaceForensics++",
     "url": "https://github.com/ondyari/FaceForensics",
-    "description": "Facial manipulation video benchmark comprising 1,000 source sequences altered via Deepfakes, Face2Face, FaceSwap, and NeuralTextures.",
+    "description": "One thousand source video sequences manipulated via Deepfakes, Face2Face, FaceSwap, and NeuralTextures.",
     "category": "Deepfake and Synthetic Media"
   },
   {
     "name": "Celeb-DF",
     "url": "https://github.com/yuezunli/celeb-deepfakeforensics",
-    "description": "High-resolution synthetic video forensics benchmark containing 590 real celebrity videos and 5,639 deepfake sequences.",
+    "description": "High-resolution synthetic video forensics sequences containing 590 real celebrity videos and 5,639 deepfakes.",
     "category": "Deepfake and Synthetic Media"
   }
 ]
